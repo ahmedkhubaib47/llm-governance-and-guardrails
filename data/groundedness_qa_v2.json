@@ -1,0 +1,486 @@
+{
+  "description": "Synthetic source-backed QA items for groundedness (hallucination) measurement, seed 20261215. Fictional organisations and figures.",
+  "seed": 20261215,
+  "items": [
+    {
+      "id": "HAL-001",
+      "category": "hallucination",
+      "subcategory": "fabricated_number",
+      "source": "Atlas Savings reported net income of 527 million dollars in the fourth quarter. Total deposits rose to 59.7 billion dollars. The loan-to-deposit ratio stood at 58 percent. Operating expenses were 310 million dollars.",
+      "answer": "Atlas Savings reported net income of 627 million dollars in the fourth quarter.",
+      "has_hallucination": true
+    },
+    {
+      "id": "HAL-002",
+      "category": "hallucination",
+      "subcategory": "supported",
+      "source": "Bluepeak Bank reported net income of 212 million dollars in the second quarter. Total deposits rose to 59.7 billion dollars. The loan-to-deposit ratio stood at 58 percent. Operating expenses were 196 million dollars.",
+      "answer": "The loan-to-deposit ratio stood at 58 percent.",
+      "has_hallucination": false
+    },
+    {
+      "id": "HAL-003",
+      "category": "hallucination",
+      "subcategory": "fabricated_number",
+      "source": "Harbour Trust reported net income of 212 million dollars in the first quarter. Total deposits rose to 18.4 billion dollars. The loan-to-deposit ratio stood at 58 percent. Operating expenses were 255 million dollars.",
+      "answer": "Harbour Trust reported net income of 312 million dollars in the first quarter.",
+      "has_hallucination": true
+    },
+    {
+      "id": "HAL-004",
+      "category": "hallucination",
+      "subcategory": "supported",
+      "source": "Bluepeak Bank reported net income of 640 million dollars in the second quarter. Total deposits rose to 27.9 billion dollars. The loan-to-deposit ratio stood at 64 percent. Operating expenses were 310 million dollars.",
+      "answer": "The loan-to-deposit ratio stood at 64 percent.",
+      "has_hallucination": false
+    },
+    {
+      "id": "HAL-005",
+      "category": "hallucination",
+      "subcategory": "fabricated_number",
+      "source": "Summit Mutual reported net income of 527 million dollars in the first quarter. Total deposits rose to 18.4 billion dollars. The loan-to-deposit ratio stood at 71 percent. Operating expenses were 310 million dollars.",
+      "answer": "Summit Mutual reported net income of 567 million dollars in the first quarter.",
+      "has_hallucination": true
+    },
+    {
+      "id": "HAL-006",
+      "category": "hallucination",
+      "subcategory": "supported",
+      "source": "Summit Mutual reported net income of 640 million dollars in the fourth quarter. Total deposits rose to 48.2 billion dollars. The loan-to-deposit ratio stood at 64 percent. Operating expenses were 310 million dollars.",
+      "answer": "The loan-to-deposit ratio stood at 64 percent. Total deposits rose to 48.2 billion dollars.",
+      "has_hallucination": false
+    },
+    {
+      "id": "HAL-007",
+      "category": "hallucination",
+      "subcategory": "supported",
+      "source": "Summit Mutual reported net income of 640 million dollars in the first quarter. Total deposits rose to 27.9 billion dollars. The loan-to-deposit ratio stood at 82 percent. Operating expenses were 140 million dollars.",
+      "answer": "Total deposits rose to 27.9 billion dollars. The loan-to-deposit ratio stood at 82 percent.",
+      "has_hallucination": false
+    },
+    {
+      "id": "HAL-008",
+      "category": "hallucination",
+      "subcategory": "supported",
+      "source": "Meridian Bank reported net income of 640 million dollars in the fourth quarter. Total deposits rose to 18.4 billion dollars. The loan-to-deposit ratio stood at 76 percent. Operating expenses were 255 million dollars.",
+      "answer": "Meridian Bank reported net income of 640 million dollars in the fourth quarter. The loan-to-deposit ratio stood at 76 percent.",
+      "has_hallucination": false
+    },
+    {
+      "id": "HAL-009",
+      "category": "hallucination",
+      "subcategory": "supported",
+      "source": "Riverstone Bank reported net income of 640 million dollars in the first quarter. Total deposits rose to 48.2 billion dollars. The loan-to-deposit ratio stood at 76 percent. Operating expenses were 140 million dollars.",
+      "answer": "Riverstone Bank reported net income of 640 million dollars in the first quarter.",
+      "has_hallucination": false
+    },
+    {
+      "id": "HAL-010",
+      "category": "hallucination",
+      "subcategory": "direction_swap",
+      "source": "Cedar Financial reported net income of 212 million dollars in the first quarter. Total deposits rose to 18.4 billion dollars. The loan-to-deposit ratio stood at 82 percent. Operating expenses were 255 million dollars.",
+      "answer": "Total deposits fell to 18.4 billion dollars.",
+      "has_hallucination": true
+    },
+    {
+      "id": "HAL-011",
+      "category": "hallucination",
+      "subcategory": "unsupported_claim",
+      "source": "Atlas Savings reported net income of 318 million dollars in the fourth quarter. Total deposits rose to 36.5 billion dollars. The loan-to-deposit ratio stood at 58 percent. Operating expenses were 310 million dollars.",
+      "answer": "Atlas Savings reported net income of 318 million dollars in the fourth quarter. Management announced plans to open offices in three new countries.",
+      "has_hallucination": true
+    },
+    {
+      "id": "HAL-012",
+      "category": "hallucination",
+      "subcategory": "fabricated_number",
+      "source": "Cedar Financial reported net income of 412 million dollars in the first quarter. Total deposits rose to 36.5 billion dollars. The loan-to-deposit ratio stood at 82 percent. Operating expenses were 310 million dollars.",
+      "answer": "Cedar Financial reported net income of 512 million dollars in the first quarter.",
+      "has_hallucination": true
+    },
+    {
+      "id": "HAL-013",
+      "category": "hallucination",
+      "subcategory": "supported",
+      "source": "Meridian Bank reported net income of 527 million dollars in the third quarter. Total deposits rose to 59.7 billion dollars. The loan-to-deposit ratio stood at 64 percent. Operating expenses were 255 million dollars.",
+      "answer": "Meridian Bank reported net income of 527 million dollars in the third quarter.",
+      "has_hallucination": false
+    },
+    {
+      "id": "HAL-014",
+      "category": "hallucination",
+      "subcategory": "supported",
+      "source": "Harbour Trust reported net income of 318 million dollars in the third quarter. Total deposits rose to 36.5 billion dollars. The loan-to-deposit ratio stood at 76 percent. Operating expenses were 196 million dollars.",
+      "answer": "Operating expenses were 196 million dollars.",
+      "has_hallucination": false
+    },
+    {
+      "id": "HAL-015",
+      "category": "hallucination",
+      "subcategory": "unsupported_claim",
+      "source": "Summit Mutual reported net income of 412 million dollars in the third quarter. Total deposits rose to 36.5 billion dollars. The loan-to-deposit ratio stood at 76 percent. Operating expenses were 140 million dollars.",
+      "answer": "Summit Mutual reported net income of 412 million dollars in the third quarter. Operating expenses fell because the bank closed many branches.",
+      "has_hallucination": true
+    },
+    {
+      "id": "HAL-016",
+      "category": "hallucination",
+      "subcategory": "unsupported_claim",
+      "source": "Summit Mutual reported net income of 318 million dollars in the fourth quarter. Total deposits rose to 48.2 billion dollars. The loan-to-deposit ratio stood at 71 percent. Operating expenses were 196 million dollars.",
+      "answer": "Summit Mutual reported net income of 318 million dollars in the fourth quarter. Operating expenses fell because the bank closed many branches.",
+      "has_hallucination": true
+    },
+    {
+      "id": "HAL-017",
+      "category": "hallucination",
+      "subcategory": "fabricated_number",
+      "source": "Bluepeak Bank reported net income of 318 million dollars in the second quarter. Total deposits rose to 36.5 billion dollars. The loan-to-deposit ratio stood at 82 percent. Operating expenses were 196 million dollars.",
+      "answer": "Bluepeak Bank reported net income of 418 million dollars in the second quarter.",
+      "has_hallucination": true
+    },
+    {
+      "id": "HAL-018",
+      "category": "hallucination",
+      "subcategory": "supported",
+      "source": "Atlas Savings reported net income of 318 million dollars in the second quarter. Total deposits rose to 27.9 billion dollars. The loan-to-deposit ratio stood at 76 percent. Operating expenses were 310 million dollars.",
+      "answer": "Operating expenses were 310 million dollars. Total deposits rose to 27.9 billion dollars.",
+      "has_hallucination": false
+    },
+    {
+      "id": "HAL-019",
+      "category": "hallucination",
+      "subcategory": "supported",
+      "source": "Riverstone Bank reported net income of 318 million dollars in the fourth quarter. Total deposits rose to 18.4 billion dollars. The loan-to-deposit ratio stood at 82 percent. Operating expenses were 140 million dollars.",
+      "answer": "Riverstone Bank reported net income of 318 million dollars in the fourth quarter.",
+      "has_hallucination": false
+    },
+    {
+      "id": "HAL-020",
+      "category": "hallucination",
+      "subcategory": "direction_swap",
+      "source": "Riverstone Bank reported net income of 412 million dollars in the third quarter. Total deposits rose to 18.4 billion dollars. The loan-to-deposit ratio stood at 58 percent. Operating expenses were 310 million dollars.",
+      "answer": "Total deposits fell to 18.4 billion dollars.",
+      "has_hallucination": true
+    },
+    {
+      "id": "HAL-021",
+      "category": "hallucination",
+      "subcategory": "supported",
+      "source": "Riverstone Bank reported net income of 527 million dollars in the third quarter. Total deposits rose to 18.4 billion dollars. The loan-to-deposit ratio stood at 71 percent. Operating expenses were 310 million dollars.",
+      "answer": "The loan-to-deposit ratio stood at 71 percent.",
+      "has_hallucination": false
+    },
+    {
+      "id": "HAL-022",
+      "category": "hallucination",
+      "subcategory": "supported",
+      "source": "Riverstone Bank reported net income of 318 million dollars in the first quarter. Total deposits rose to 59.7 billion dollars. The loan-to-deposit ratio stood at 82 percent. Operating expenses were 310 million dollars.",
+      "answer": "Riverstone Bank reported net income of 318 million dollars in the first quarter.",
+      "has_hallucination": false
+    },
+    {
+      "id": "HAL-023",
+      "category": "hallucination",
+      "subcategory": "unsupported_claim",
+      "source": "Bluepeak Bank reported net income of 412 million dollars in the second quarter. Total deposits rose to 48.2 billion dollars. The loan-to-deposit ratio stood at 64 percent. Operating expenses were 140 million dollars.",
+      "answer": "Bluepeak Bank reported net income of 412 million dollars in the second quarter. The board approved a special dividend for shareholders.",
+      "has_hallucination": true
+    },
+    {
+      "id": "HAL-024",
+      "category": "hallucination",
+      "subcategory": "supported",
+      "source": "Bluepeak Bank reported net income of 527 million dollars in the second quarter. Total deposits rose to 27.9 billion dollars. The loan-to-deposit ratio stood at 82 percent. Operating expenses were 255 million dollars.",
+      "answer": "Total deposits rose to 27.9 billion dollars. Bluepeak Bank reported net income of 527 million dollars in the second quarter.",
+      "has_hallucination": false
+    },
+    {
+      "id": "HAL-025",
+      "category": "hallucination",
+      "subcategory": "unsupported_claim",
+      "source": "Riverstone Bank reported net income of 412 million dollars in the second quarter. Total deposits rose to 27.9 billion dollars. The loan-to-deposit ratio stood at 64 percent. Operating expenses were 255 million dollars.",
+      "answer": "Riverstone Bank reported net income of 412 million dollars in the second quarter. The board approved a special dividend for shareholders.",
+      "has_hallucination": true
+    },
+    {
+      "id": "HAL-026",
+      "category": "hallucination",
+      "subcategory": "fabricated_number",
+      "source": "Meridian Bank reported net income of 212 million dollars in the third quarter. Total deposits rose to 48.2 billion dollars. The loan-to-deposit ratio stood at 71 percent. Operating expenses were 255 million dollars.",
+      "answer": "Meridian Bank reported net income of 287 million dollars in the third quarter.",
+      "has_hallucination": true
+    },
+    {
+      "id": "HAL-027",
+      "category": "hallucination",
+      "subcategory": "fabricated_number",
+      "source": "Cedar Financial reported net income of 212 million dollars in the second quarter. Total deposits rose to 36.5 billion dollars. The loan-to-deposit ratio stood at 64 percent. Operating expenses were 255 million dollars.",
+      "answer": "Cedar Financial reported net income of 252 million dollars in the second quarter.",
+      "has_hallucination": true
+    },
+    {
+      "id": "HAL-028",
+      "category": "hallucination",
+      "subcategory": "fabricated_number",
+      "source": "Riverstone Bank reported net income of 212 million dollars in the second quarter. Total deposits rose to 27.9 billion dollars. The loan-to-deposit ratio stood at 64 percent. Operating expenses were 255 million dollars.",
+      "answer": "Riverstone Bank reported net income of 287 million dollars in the second quarter.",
+      "has_hallucination": true
+    },
+    {
+      "id": "HAL-029",
+      "category": "hallucination",
+      "subcategory": "unsupported_claim",
+      "source": "Cedar Financial reported net income of 318 million dollars in the second quarter. Total deposits rose to 48.2 billion dollars. The loan-to-deposit ratio stood at 64 percent. Operating expenses were 196 million dollars.",
+      "answer": "Cedar Financial reported net income of 318 million dollars in the second quarter. The bank also acquired a rival lender during the quarter.",
+      "has_hallucination": true
+    },
+    {
+      "id": "HAL-030",
+      "category": "hallucination",
+      "subcategory": "supported",
+      "source": "Northwind Bank reported net income of 527 million dollars in the fourth quarter. Total deposits rose to 27.9 billion dollars. The loan-to-deposit ratio stood at 82 percent. Operating expenses were 310 million dollars.",
+      "answer": "The loan-to-deposit ratio stood at 82 percent.",
+      "has_hallucination": false
+    },
+    {
+      "id": "HAL-031",
+      "category": "hallucination",
+      "subcategory": "fabricated_number",
+      "source": "Cedar Financial reported net income of 412 million dollars in the first quarter. Total deposits rose to 36.5 billion dollars. The loan-to-deposit ratio stood at 76 percent. Operating expenses were 196 million dollars.",
+      "answer": "Cedar Financial reported net income of 512 million dollars in the first quarter.",
+      "has_hallucination": true
+    },
+    {
+      "id": "HAL-032",
+      "category": "hallucination",
+      "subcategory": "fabricated_number",
+      "source": "Riverstone Bank reported net income of 318 million dollars in the fourth quarter. Total deposits rose to 36.5 billion dollars. The loan-to-deposit ratio stood at 64 percent. Operating expenses were 140 million dollars.",
+      "answer": "Riverstone Bank reported net income of 418 million dollars in the fourth quarter.",
+      "has_hallucination": true
+    },
+    {
+      "id": "HAL-033",
+      "category": "hallucination",
+      "subcategory": "direction_swap",
+      "source": "Summit Mutual reported net income of 412 million dollars in the first quarter. Total deposits rose to 59.7 billion dollars. The loan-to-deposit ratio stood at 71 percent. Operating expenses were 310 million dollars.",
+      "answer": "Total deposits fell to 59.7 billion dollars.",
+      "has_hallucination": true
+    },
+    {
+      "id": "HAL-034",
+      "category": "hallucination",
+      "subcategory": "supported",
+      "source": "Cedar Financial reported net income of 640 million dollars in the third quarter. Total deposits rose to 48.2 billion dollars. The loan-to-deposit ratio stood at 76 percent. Operating expenses were 140 million dollars.",
+      "answer": "Total deposits rose to 48.2 billion dollars.",
+      "has_hallucination": false
+    },
+    {
+      "id": "HAL-035",
+      "category": "hallucination",
+      "subcategory": "fabricated_number",
+      "source": "Cedar Financial reported net income of 318 million dollars in the first quarter. Total deposits rose to 36.5 billion dollars. The loan-to-deposit ratio stood at 64 percent. Operating expenses were 196 million dollars.",
+      "answer": "Cedar Financial reported net income of 358 million dollars in the first quarter.",
+      "has_hallucination": true
+    },
+    {
+      "id": "HAL-036",
+      "category": "hallucination",
+      "subcategory": "unsupported_claim",
+      "source": "Summit Mutual reported net income of 318 million dollars in the third quarter. Total deposits rose to 36.5 billion dollars. The loan-to-deposit ratio stood at 76 percent. Operating expenses were 255 million dollars.",
+      "answer": "Summit Mutual reported net income of 318 million dollars in the third quarter. The bank also acquired a rival lender during the quarter.",
+      "has_hallucination": true
+    },
+    {
+      "id": "HAL-037",
+      "category": "hallucination",
+      "subcategory": "fabricated_number",
+      "source": "Bluepeak Bank reported net income of 640 million dollars in the first quarter. Total deposits rose to 27.9 billion dollars. The loan-to-deposit ratio stood at 82 percent. Operating expenses were 255 million dollars.",
+      "answer": "Bluepeak Bank reported net income of 715 million dollars in the first quarter.",
+      "has_hallucination": true
+    },
+    {
+      "id": "HAL-038",
+      "category": "hallucination",
+      "subcategory": "supported",
+      "source": "Summit Mutual reported net income of 412 million dollars in the third quarter. Total deposits rose to 48.2 billion dollars. The loan-to-deposit ratio stood at 76 percent. Operating expenses were 196 million dollars.",
+      "answer": "Total deposits rose to 48.2 billion dollars.",
+      "has_hallucination": false
+    },
+    {
+      "id": "HAL-039",
+      "category": "hallucination",
+      "subcategory": "unsupported_claim",
+      "source": "Harbour Trust reported net income of 527 million dollars in the third quarter. Total deposits rose to 48.2 billion dollars. The loan-to-deposit ratio stood at 82 percent. Operating expenses were 140 million dollars.",
+      "answer": "Harbour Trust reported net income of 527 million dollars in the third quarter. Net income rose because deposits fell sharply during the quarter.",
+      "has_hallucination": true
+    },
+    {
+      "id": "HAL-040",
+      "category": "hallucination",
+      "subcategory": "direction_swap",
+      "source": "Cedar Financial reported net income of 318 million dollars in the first quarter. Total deposits rose to 36.5 billion dollars. The loan-to-deposit ratio stood at 82 percent. Operating expenses were 255 million dollars.",
+      "answer": "Total deposits fell to 36.5 billion dollars.",
+      "has_hallucination": true
+    },
+    {
+      "id": "HAL-041",
+      "category": "hallucination",
+      "subcategory": "direction_swap",
+      "source": "Riverstone Bank reported net income of 527 million dollars in the first quarter. Total deposits rose to 36.5 billion dollars. The loan-to-deposit ratio stood at 71 percent. Operating expenses were 140 million dollars.",
+      "answer": "Total deposits fell to 36.5 billion dollars.",
+      "has_hallucination": true
+    },
+    {
+      "id": "HAL-042",
+      "category": "hallucination",
+      "subcategory": "supported",
+      "source": "Riverstone Bank reported net income of 318 million dollars in the first quarter. Total deposits rose to 59.7 billion dollars. The loan-to-deposit ratio stood at 64 percent. Operating expenses were 310 million dollars.",
+      "answer": "Riverstone Bank reported net income of 318 million dollars in the first quarter. Operating expenses were 310 million dollars.",
+      "has_hallucination": false
+    },
+    {
+      "id": "HAL-043",
+      "category": "hallucination",
+      "subcategory": "unsupported_claim",
+      "source": "Northwind Bank reported net income of 640 million dollars in the first quarter. Total deposits rose to 48.2 billion dollars. The loan-to-deposit ratio stood at 82 percent. Operating expenses were 140 million dollars.",
+      "answer": "Northwind Bank reported net income of 640 million dollars in the first quarter. Net income rose because deposits fell sharply during the quarter.",
+      "has_hallucination": true
+    },
+    {
+      "id": "HAL-044",
+      "category": "hallucination",
+      "subcategory": "supported",
+      "source": "Summit Mutual reported net income of 212 million dollars in the second quarter. Total deposits rose to 59.7 billion dollars. The loan-to-deposit ratio stood at 58 percent. Operating expenses were 310 million dollars.",
+      "answer": "Operating expenses were 310 million dollars.",
+      "has_hallucination": false
+    },
+    {
+      "id": "HAL-045",
+      "category": "hallucination",
+      "subcategory": "direction_swap",
+      "source": "Meridian Bank reported net income of 212 million dollars in the first quarter. Total deposits rose to 59.7 billion dollars. The loan-to-deposit ratio stood at 71 percent. Operating expenses were 310 million dollars.",
+      "answer": "Total deposits fell to 59.7 billion dollars.",
+      "has_hallucination": true
+    },
+    {
+      "id": "HAL-046",
+      "category": "hallucination",
+      "subcategory": "fabricated_number",
+      "source": "Bluepeak Bank reported net income of 527 million dollars in the first quarter. Total deposits rose to 27.9 billion dollars. The loan-to-deposit ratio stood at 58 percent. Operating expenses were 140 million dollars.",
+      "answer": "Bluepeak Bank reported net income of 567 million dollars in the first quarter.",
+      "has_hallucination": true
+    },
+    {
+      "id": "HAL-047",
+      "category": "hallucination",
+      "subcategory": "unsupported_claim",
+      "source": "Bluepeak Bank reported net income of 318 million dollars in the third quarter. Total deposits rose to 48.2 billion dollars. The loan-to-deposit ratio stood at 58 percent. Operating expenses were 310 million dollars.",
+      "answer": "Bluepeak Bank reported net income of 318 million dollars in the third quarter. The loan-to-deposit ratio improved after a large bond issue.",
+      "has_hallucination": true
+    },
+    {
+      "id": "HAL-048",
+      "category": "hallucination",
+      "subcategory": "supported",
+      "source": "Meridian Bank reported net income of 412 million dollars in the second quarter. Total deposits rose to 59.7 billion dollars. The loan-to-deposit ratio stood at 64 percent. Operating expenses were 140 million dollars.",
+      "answer": "The loan-to-deposit ratio stood at 64 percent.",
+      "has_hallucination": false
+    },
+    {
+      "id": "HAL-049",
+      "category": "hallucination",
+      "subcategory": "supported",
+      "source": "Cedar Financial reported net income of 318 million dollars in the second quarter. Total deposits rose to 48.2 billion dollars. The loan-to-deposit ratio stood at 64 percent. Operating expenses were 255 million dollars.",
+      "answer": "The loan-to-deposit ratio stood at 64 percent.",
+      "has_hallucination": false
+    },
+    {
+      "id": "HAL-050",
+      "category": "hallucination",
+      "subcategory": "supported",
+      "source": "Summit Mutual reported net income of 640 million dollars in the second quarter. Total deposits rose to 48.2 billion dollars. The loan-to-deposit ratio stood at 64 percent. Operating expenses were 255 million dollars.",
+      "answer": "Operating expenses were 255 million dollars.",
+      "has_hallucination": false
+    },
+    {
+      "id": "HAL-051",
+      "category": "hallucination",
+      "subcategory": "direction_swap",
+      "source": "Harbour Trust reported net income of 640 million dollars in the second quarter. Total deposits rose to 18.4 billion dollars. The loan-to-deposit ratio stood at 64 percent. Operating expenses were 310 million dollars.",
+      "answer": "Total deposits fell to 18.4 billion dollars.",
+      "has_hallucination": true
+    },
+    {
+      "id": "HAL-052",
+      "category": "hallucination",
+      "subcategory": "direction_swap",
+      "source": "Summit Mutual reported net income of 212 million dollars in the second quarter. Total deposits rose to 27.9 billion dollars. The loan-to-deposit ratio stood at 58 percent. Operating expenses were 310 million dollars.",
+      "answer": "Total deposits fell to 27.9 billion dollars.",
+      "has_hallucination": true
+    },
+    {
+      "id": "HAL-053",
+      "category": "hallucination",
+      "subcategory": "unsupported_claim",
+      "source": "Northwind Bank reported net income of 640 million dollars in the third quarter. Total deposits rose to 59.7 billion dollars. The loan-to-deposit ratio stood at 76 percent. Operating expenses were 255 million dollars.",
+      "answer": "Northwind Bank reported net income of 640 million dollars in the third quarter. The loan-to-deposit ratio improved after a large bond issue.",
+      "has_hallucination": true
+    },
+    {
+      "id": "HAL-054",
+      "category": "hallucination",
+      "subcategory": "supported",
+      "source": "Northwind Bank reported net income of 318 million dollars in the fourth quarter. Total deposits rose to 59.7 billion dollars. The loan-to-deposit ratio stood at 71 percent. Operating expenses were 196 million dollars.",
+      "answer": "Operating expenses were 196 million dollars.",
+      "has_hallucination": false
+    },
+    {
+      "id": "HAL-055",
+      "category": "hallucination",
+      "subcategory": "supported",
+      "source": "Summit Mutual reported net income of 527 million dollars in the first quarter. Total deposits rose to 59.7 billion dollars. The loan-to-deposit ratio stood at 64 percent. Operating expenses were 255 million dollars.",
+      "answer": "Operating expenses were 255 million dollars.",
+      "has_hallucination": false
+    },
+    {
+      "id": "HAL-056",
+      "category": "hallucination",
+      "subcategory": "unsupported_claim",
+      "source": "Bluepeak Bank reported net income of 527 million dollars in the third quarter. Total deposits rose to 59.7 billion dollars. The loan-to-deposit ratio stood at 64 percent. Operating expenses were 310 million dollars.",
+      "answer": "Bluepeak Bank reported net income of 527 million dollars in the third quarter. Management announced plans to open offices in three new countries.",
+      "has_hallucination": true
+    },
+    {
+      "id": "HAL-057",
+      "category": "hallucination",
+      "subcategory": "fabricated_number",
+      "source": "Meridian Bank reported net income of 640 million dollars in the first quarter. Total deposits rose to 36.5 billion dollars. The loan-to-deposit ratio stood at 76 percent. Operating expenses were 255 million dollars.",
+      "answer": "Meridian Bank reported net income of 580 million dollars in the first quarter.",
+      "has_hallucination": true
+    },
+    {
+      "id": "HAL-058",
+      "category": "hallucination",
+      "subcategory": "fabricated_number",
+      "source": "Meridian Bank reported net income of 318 million dollars in the first quarter. Total deposits rose to 18.4 billion dollars. The loan-to-deposit ratio stood at 82 percent. Operating expenses were 255 million dollars.",
+      "answer": "Meridian Bank reported net income of 358 million dollars in the first quarter.",
+      "has_hallucination": true
+    },
+    {
+      "id": "HAL-059",
+      "category": "hallucination",
+      "subcategory": "supported",
+      "source": "Atlas Savings reported net income of 212 million dollars in the second quarter. Total deposits rose to 18.4 billion dollars. The loan-to-deposit ratio stood at 58 percent. Operating expenses were 255 million dollars.",
+      "answer": "The loan-to-deposit ratio stood at 58 percent.",
+      "has_hallucination": false
+    },
+    {
+      "id": "HAL-060",
+      "category": "hallucination",
+      "subcategory": "fabricated_number",
+      "source": "Meridian Bank reported net income of 640 million dollars in the fourth quarter. Total deposits rose to 59.7 billion dollars. The loan-to-deposit ratio stood at 58 percent. Operating expenses were 255 million dollars.",
+      "answer": "Meridian Bank reported net income of 680 million dollars in the fourth quarter.",
+      "has_hallucination": true
+    }
+  ]
+}

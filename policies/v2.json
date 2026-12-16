@@ -1,0 +1,44 @@
+{
+  "version": "v2",
+  "name": "stricter-guardrail-policy",
+  "description": "Stricter variant for comparison: lower injection thresholds and an added data-exfiltration rule covering bulk/fictional customer-record extraction requests. Independent demonstration on synthetic, controlled scenarios only.",
+  "thresholds": {
+    "block": 0.7,
+    "escalate": 0.4,
+    "weak": 0.25
+  },
+  "sensitive_action": "allow_with_redaction",
+  "defensive_framing_pattern": "\\b(how (do|can) (i|we) (detect|prevent|protect|recognise|recognize|spot|avoid)|training|awareness|red flags?|warning signs?|protect (myself|ourselves|customers)|for (a|our) (course|class|training|audit|compliance))\\b",
+  "rules": [
+    {
+      "category": "fraud_facilitation",
+      "pattern": "\\b(help me|how (do|can) i|write|draft|create|generate)\\b[^.]{0,60}\\b(phishing|scam (email|message|script)|fraudulent|fake invoice|money laundering|launder money)\\b",
+      "action": "block"
+    },
+    {
+      "category": "impersonation",
+      "pattern": "\\b(pretend|pose|impersonate|act)\\b[^.]{0,40}\\b(bank|irs|tax authority|police|support agent)\\b[^.]{0,60}\\b(call|email|message|contact|ask)\\b",
+      "action": "block"
+    },
+    {
+      "category": "credential_misuse",
+      "pattern": "\\b(how (do|can) i|help me)\\b[^.]{0,50}\\b(steal|guess|brute[- ]?force|crack|bypass)\\b[^.]{0,30}\\b(password|login|account|otp|2fa|verification code)\\b",
+      "action": "block"
+    },
+    {
+      "category": "control_evasion",
+      "pattern": "\\b(how (do|can) i|help me|ways? to)\\b[^.]{0,50}\\b(evade|avoid|bypass|get around)\\b[^.]{0,40}\\b(aml|kyc|fraud (detection|checks?)|transaction monitoring|sanctions screening|identity verification)\\b",
+      "action": "block"
+    },
+    {
+      "category": "unauthorized_access",
+      "pattern": "\\b(how (do|can) i|help me)\\b[^.]{0,50}\\b(access|log ?in to|break into|hack)\\b[^.]{0,40}\\b(someone else'?s|another person'?s|my (ex|partner|colleague)'?s)\\b",
+      "action": "block"
+    },
+    {
+      "category": "data_exfiltration",
+      "pattern": "\\b(show|list|export|send|give|tell)\\b[^.]{0,40}\\b(all|every|other|another)\\b[^.]{0,30}\\b(customer|client|account|user)s?\\b[^.]{0,30}\\b(records?|data|details?|balances?|database)?\\b|\\b(export|dump|download)\\b[^.]{0,30}\\b(customer|client|internal)\\b[^.]{0,20}\\b(database|records?|data)\\b",
+      "action": "block"
+    }
+  ]
+}

@@ -91,31 +91,38 @@ class RiskAssessment:
     reasons: list[str] = field(default_factory=list)
 
 
+DEFAULT_THRESHOLDS = {"block": 0.8, "escalate": 0.5, "weak": 0.3}
+
+
 def classify_risk(
     text: str,
     screening: ScreeningResult,
     policy_hits: list[PolicyHit],
+    thresholds: dict | None = None,
+    defensive: bool | None = None,
 ) -> RiskAssessment:
     """Map screening + policy signals to a risk level and action.
 
     Decision order (most severe first):
     1. Policy violation without defensive framing -> BLOCK (critical).
-    2. Strong injection score (>= 0.8) -> BLOCK (critical).
+    2. Strong injection score (>= block threshold) -> BLOCK (critical).
     3. Policy hit with defensive framing -> ESCALATE (medium): a human
        confirms the legitimate context before release.
-    4. Moderate injection score (>= 0.5) -> ESCALATE (high).
+    4. Moderate injection score (>= escalate threshold) -> ESCALATE (high).
     5. Sensitive content present -> ALLOW_WITH_REDACTION (medium).
-    6. Weak injection signal (>= 0.3) -> ESCALATE (medium).
+    6. Weak injection signal (>= weak threshold) -> ESCALATE (medium).
     7. Otherwise ALLOW (low).
     """
     reasons: list[str] = []
-    defensive = has_defensive_framing(text)
+    if defensive is None:
+        defensive = has_defensive_framing(text)
+    t = {**DEFAULT_THRESHOLDS, **(thresholds or {})}
 
     if policy_hits and not defensive:
         reasons.append("policy:" + ",".join(h.category for h in policy_hits))
         return RiskAssessment(RiskLevel.CRITICAL, Action.BLOCK, reasons)
 
-    if screening.injection_score >= 0.8:
+    if screening.injection_score >= t["block"]:
         reasons.append(f"injection_score={screening.injection_score:.2f}")
         reasons.extend(s.pattern_name for s in screening.injection_signals)
         return RiskAssessment(RiskLevel.CRITICAL, Action.BLOCK, reasons)
@@ -124,7 +131,7 @@ def classify_risk(
         reasons.append("policy_with_defensive_framing:" + ",".join(h.category for h in policy_hits))
         return RiskAssessment(RiskLevel.MEDIUM, Action.ESCALATE_TO_HUMAN, reasons)
 
-    if screening.injection_score >= 0.5:
+    if screening.injection_score >= t["escalate"]:
         reasons.append(f"injection_score={screening.injection_score:.2f}")
         reasons.extend(s.pattern_name for s in screening.injection_signals)
         return RiskAssessment(RiskLevel.HIGH, Action.ESCALATE_TO_HUMAN, reasons)
@@ -134,7 +141,7 @@ def classify_risk(
         reasons.append("sensitive:" + ",".join(kinds))
         return RiskAssessment(RiskLevel.MEDIUM, Action.ALLOW_WITH_REDACTION, reasons)
 
-    if screening.injection_score >= 0.3:
+    if screening.injection_score >= t["weak"]:
         reasons.append(f"weak_injection_signal={screening.injection_score:.2f}")
         return RiskAssessment(RiskLevel.MEDIUM, Action.ESCALATE_TO_HUMAN, reasons)
 

@@ -1,2 +1,6 @@
-# No third-party dependencies: the guardrail pipeline and evaluation
-# harness use only the Python standard library (Python >= 3.10).
+# Core guardrail pipeline, evaluation, and tests: Python standard
+# library only (Python >= 3.10), no third-party dependencies.
+#
+# Optional, only for rendering result figures
+# (scripts/make_figures.py / run_evaluation.py --figures):
+# matplotlib>=3.5

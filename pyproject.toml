@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-governance-guardrails"
+version = "0.2.0"
+description = "Independent demonstration of LLM governance guardrails: screening, policy-as-code, escalation, audit logging, threshold and error analysis, groundedness measurement on synthetic controlled scenarios."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+figures = ["matplotlib>=3.5"]
+
+[project.scripts]
+guardrails = "guardrails.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
