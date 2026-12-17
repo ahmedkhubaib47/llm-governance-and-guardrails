@@ -5,6 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "llm-governance-guardrails"
 version = "0.2.0"
+authors = [{ name = "Ahmed Khubaib" }]
 description = "Independent demonstration of LLM governance guardrails: screening, policy-as-code, escalation, audit logging, threshold and error analysis, groundedness measurement on synthetic controlled scenarios."
 requires-python = ">=3.10"
 dependencies = []

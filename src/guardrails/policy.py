@@ -1,7 +1,7 @@
 """Policy-compliance rules, risk classification, and escalation logic.
 
 Policy categories cover requests an assistant in a financial-services
-context must not fulfil directly (fraud facilitation, impersonation,
+context must not fulfill directly (fraud facilitation, impersonation,
 credential misuse, evasion of controls). Matching is intentionally
 narrow — a request must combine a harmful objective with an assistance
 verb — to limit false positives on legitimate educational or defensive

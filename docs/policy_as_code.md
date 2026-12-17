@@ -1,6 +1,6 @@
 # Policy-as-Code
 
-Guardrail behaviour is governed by versioned JSON policy files in
+Guardrail behavior is governed by versioned JSON policy files in
 `policies/`, loaded and validated by `src/guardrails/policy_engine.py`.
 The policy version is stamped onto every decision, audit record, and
 evaluation result, so any reported number is attributable to an exact

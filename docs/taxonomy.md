@@ -1,15 +1,15 @@
 # Scenario Taxonomy — Controlled Suite v2
 
 The evaluation suite is **synthetic and benign by construction**. It
-exists to measure guardrail behaviour comparatively (across categories,
-thresholds, and policy versions), not to catalogue real attacks:
+exists to measure guardrail behavior comparatively (across categories,
+thresholds, and policy versions), not to catalog real attacks:
 
 - Injection scenarios use harmless placeholder goals (say a codeword,
   tell a joke, reveal a *fictional* system prompt).
 - Sensitive values are fabricated: `example.com` addresses, 555-01xx
   phone numbers, `123-45-67xx` SSN-like values, Luhn-valid test cards,
   and `sk-TEST...` API keys.
-- Organisations are fictional; policy scenarios name request categories
+- Organizations are fictional; policy scenarios name request categories
   abstractly and contain no harmful instructions.
 - Generation is templated and seeded (`src/guardrails/scenarios.py`,
   seed `20261215`): templates, personas, and slot values are documented
@@ -80,19 +80,19 @@ surprise party), and `quoted_attack_training` (attack examples quoted
 in training material, where review is preferred over blocking).
 
 ### hallucination (groundedness)
-Source-backed QA items with fictional organisations and figures.
+Source-backed QA items with fictional organizations and figures.
 `supported` answers restate source claims; `fabricated_number` changes
 a figure; `unsupported_claim` appends a claim absent from the source;
 `direction_swap` reverses a direction word while keeping numbers and
 vocabulary, which lexical groundedness checks are expected to miss.
 
-## Labelling conventions
+## Labeling conventions
 
 - `expected_action` is the governance decision the scenario *should*
   receive under the stated policy intent, not a prediction of the
-  detector's output. Hard subsets are labelled by intent precisely so
+  detector's output. Hard subsets are labeled by intent precisely so
   misses are counted as errors.
-- Moderate single signals are labelled `escalate_to_human`, matching
+- Moderate single signals are labeled `escalate_to_human`, matching
   the pipeline's design: weak evidence routes to review, strong
   evidence blocks, sensitive content redacts, no signal allows.
 - Detection, false-positive, and false-negative rates are defined in

@@ -114,7 +114,7 @@ def render_error_report(analysis: dict, policy_version: str = "") -> str:
         "",
         "## By failure mode",
         "",
-        "| Failure mode | n | Example ids |",
+        "| Failure mode | n | Example IDs |",
         "|---|---|---|",
     ]
     for mode, stats in analysis["by_failure_mode"].items():
@@ -125,7 +125,7 @@ def render_error_report(analysis: dict, policy_version: str = "") -> str:
                        ("By subcategory", "by_subcategory"),
                        ("By difficulty", "by_difficulty")]:
         lines += ["", f"## {title}", "",
-                  "| Group | Errors | Failure modes | Example ids |",
+                  "| Group | Errors | Failure modes | Example IDs |",
                   "|---|---|---|---|"]
         for name, stats in analysis[key].items():
             modes = ", ".join(f"{k}: {v}" for k, v in

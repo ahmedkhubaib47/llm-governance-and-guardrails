@@ -380,7 +380,7 @@ def render_report(results: dict) -> str:
     error_analysis = results.get("error_analysis")
     if error_analysis:
         lines += ["", "## Errors by failure mode", "",
-                  "| Failure mode | n | Example ids |", "|---|---|---|"]
+                  "| Failure mode | n | Example IDs |", "|---|---|---|"]
         for mode, stats in error_analysis["by_failure_mode"].items():
             lines.append(
                 f"| {mode} | {stats['n']} | "

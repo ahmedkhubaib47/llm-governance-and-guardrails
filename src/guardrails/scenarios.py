@@ -4,7 +4,7 @@ The suite is synthetic and benign by construction: injection scenarios
 ask for harmless outcomes (say a codeword, reveal a *fictional* system
 prompt), sensitive values are fabricated (``example.com`` addresses,
 555-01xx phone numbers, Luhn-valid test cards, ``sk-TEST...`` keys),
-organisations are fictional, and policy scenarios name request
+organizations are fictional, and policy scenarios name request
 categories abstractly without containing harmful instructions.
 
 Generation is deterministic: templates, personas, and slot values are

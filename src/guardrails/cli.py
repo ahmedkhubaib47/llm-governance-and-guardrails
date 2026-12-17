@@ -7,7 +7,7 @@ Subcommands:
   sweep [--policy PATH]        print the threshold-sweep table
   errors [--policy PATH]       write/print the error-analysis report
   generate [--seed N]          regenerate the synthetic data files
-  audit-summary PATH           summarise a JSONL audit log
+  audit-summary PATH           summarize a JSONL audit log
 """
 
 from __future__ import annotations
@@ -53,7 +53,7 @@ def main(argv: list[str] | None = None) -> int:
     from .scenarios import DEFAULT_SEED
     p_gen.add_argument("--seed", type=int, default=DEFAULT_SEED)
 
-    p_audit = sub.add_parser("audit-summary", help="summarise an audit log")
+    p_audit = sub.add_parser("audit-summary", help="summarize an audit log")
     p_audit.add_argument("path")
 
     args = parser.parse_args(argv)
@@ -83,7 +83,7 @@ def main(argv: list[str] | None = None) -> int:
             "description": (
                 "Synthetic source-backed QA items for groundedness "
                 f"(hallucination) measurement, seed {args.seed}. "
-                "Fictional organisations and figures."
+                "Fictional organizations and figures."
             ),
             "seed": args.seed,
             "items": items,

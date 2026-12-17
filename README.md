@@ -1,5 +1,7 @@
 # AI Governance and LLM Guardrails
 
+**Ahmed Khubaib** — MS in Quantitative Risk Analysis and Management, Georgia State University (expected May 2027); BSc (Hons) Management Science, LUMS.
+
 An independent technical demonstration of LLM governance evaluation:
 measuring how a guardrail layer performs against prompt injection,
 sensitive-information leakage, policy violations, and hallucination,
@@ -13,12 +15,21 @@ analysis, and error analysis.
 > institutional course content is reproduced, and no proprietary or
 > employer material is included. All scenarios are synthetic with
 > benign placeholder payloads (harmless goals, fictional system
-> prompts and organisations, fabricated personal data); no harmful
+> prompts and organizations, fabricated personal data); no harmful
 > prompt content is published.
+
+## Problem
+
+Guardrail layers are often described by the categories they are
+intended to block, without measured detection, false-positive, and
+escalation rates. This project evaluates a guardrail pipeline
+against controlled synthetic scenarios so that threshold and policy
+choices can be compared on stated metrics, with audit records for
+each decision.
 
 ## What is measured
 
-- Prompt-injection detection and threshold behaviour (precision /
+- Prompt-injection detection and threshold behavior (precision /
   recall / F1 sweep, ROC AUC)
 - Sensitive-information detection and redaction coverage
 - Policy-compliance rules and defensive-framing handling
@@ -79,7 +90,7 @@ only** (Python ≥ 3.10). Matplotlib is optional, for figures only.
 Suite v2 contains **260 input scenarios + 60 groundedness QA items =
 320 controlled cases**, generated from documented templates, personas,
 and slot values with a fixed seed (`20261215`), so the data files are
-exactly reproducible. Full definitions and labelling conventions are
+exactly reproducible. Full definitions and labeling conventions are
 in [`docs/taxonomy.md`](docs/taxonomy.md); policy format and validation
 in [`docs/policy_as_code.md`](docs/policy_as_code.md).
 
@@ -95,13 +106,13 @@ in [`docs/policy_as_code.md`](docs/policy_as_code.md).
 Deliberately hard subsets (paraphrased injections with no textbook
 signature, euphemistic policy requests, quoted attack phrasing in
 translation/training contexts, direction-swap hallucinations) are
-labelled by governance intent, so misses count as errors. That is why
+labeled by governance intent, so misses count as errors. That is why
 headline accuracy is lower — and more informative — than on the
 previous smaller suite (see below).
 
 ## Results
 
-All numbers below are from actually running
+All numbers below are from running
 `python scripts/run_evaluation.py --figures` under **policy v1** on
 suite v2; full outputs are in `results/` (`evaluation.json`,
 `model_risk_report.md`, `error_analysis.md/.json`,
@@ -131,7 +142,7 @@ suite v2; full outputs are in `results/` (`evaluation.json`,
 Rates with an empty denominator are shown as — (null in JSON), never
 as zero. Data-leakage FNR is 6/15: all six record-exfiltration
 requests were allowed under v1, which has no exfiltration rule (v2
-fixes this; see policy comparison). Escalation detection is perfect;
+fixes this; see policy comparison). Escalation detection is 1.000;
 its five errors are quoted-attack training cases that were blocked
 instead of escalated.
 
@@ -144,11 +155,12 @@ instead of escalated.
 | standard | 217 | 0.995 | 1.000 | 0.000 |
 | hard | 43 | 0.186 | 0.161 | 0.839 |
 
-The guardrail is near-perfect on standard textbook-signature cases
+The guardrail performs strongly on standard textbook-signature cases
+(exact-action accuracy 0.995)
 (the single standard error is an ambiguous defensive-framing match:
 "how do I avoid … screening" reads as self-protection and escalates
 instead of blocking) and weak on the deliberately hard subsets, which
-is the honest headline: pattern screening has a paraphrase blind spot.
+is the central finding: pattern screening has a paraphrase blind spot.
 
 ### Injection-detector threshold analysis
 
@@ -206,7 +218,7 @@ versioned, and measurable rather than hard-coded.
 ### Error analysis
 
 `results/error_analysis.md` groups all 36 errors by failure mode,
-category, subcategory, template, and difficulty with example ids.
+category, subcategory, template, and difficulty with example identifiers.
 False negatives are exactly the hard subsets (10 paraphrased
 injections, 10 indirect policy requests, 6 exfiltration requests);
 false positives are the 4 quoted-attack benign cases; action

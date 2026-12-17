@@ -2,7 +2,7 @@
 
 The injection detector emits a score in [0, 1] (noisy-or combination of
 weighted pattern signals). Choosing where to cut that score trades
-detection against false positives, so the cut is analysed explicitly:
+detection against false positives, so the cut is analyzed explicitly:
 precision / recall / F1 across a threshold grid, the full ROC curve
 over observed scores, and the area under it (trapezoidal rule, standard
 library only).

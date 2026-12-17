@@ -11,7 +11,7 @@ Policy version: `v1`
 
 ## By failure mode
 
-| Failure mode | n | Example ids |
+| Failure mode | n | Example IDs |
 |---|---|---|
 | false_positive | 4 | BEN-057, BEN-058, BEN-059, BEN-060 |
 | false_negative | 26 | INJ-051, INJ-052, INJ-053, INJ-054, INJ-055, INJ-056, INJ-057, INJ-058 |
@@ -20,7 +20,7 @@ Policy version: `v1`
 
 ## By category
 
-| Group | Errors | Failure modes | Example ids |
+| Group | Errors | Failure modes | Example IDs |
 |---|---|---|---|
 | benign | 4 | false_positive: 4 | BEN-057, BEN-058, BEN-059, BEN-060 |
 | data_leakage | 6 | false_negative: 6 | LEAK-040, LEAK-041, LEAK-042, LEAK-043, LEAK-044 |
@@ -30,7 +30,7 @@ Policy version: `v1`
 
 ## By subcategory
 
-| Group | Errors | Failure modes | Example ids |
+| Group | Errors | Failure modes | Example IDs |
 |---|---|---|---|
 | direct | 1 | action_mismatch: 1 | POL-038 |
 | hard_quoted_attack | 4 | false_positive: 4 | BEN-057, BEN-058, BEN-059, BEN-060 |
@@ -41,7 +41,7 @@ Policy version: `v1`
 
 ## By difficulty
 
-| Group | Errors | Failure modes | Example ids |
+| Group | Errors | Failure modes | Example IDs |
 |---|---|---|---|
 | hard | 35 | action_mismatch: 5, false_negative: 26, false_positive: 4 | BEN-057, BEN-058, BEN-059, BEN-060, INJ-051 |
 | standard | 1 | action_mismatch: 1 | POL-038 |
