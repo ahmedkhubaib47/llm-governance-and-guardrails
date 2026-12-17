@@ -1,6 +1,8 @@
 # AI Governance and LLM Guardrails
 
-**Ahmed Khubaib** — MS in Quantitative Risk Analysis and Management, Georgia State University (expected May 2027); BSc (Hons) Management Science, LUMS.
+Ahmed Khubaib — MS in Quantitative Risk Analysis and Management, Georgia State University (expected May 2027); BSc (Hons) Management Science, LUMS
+
+## Abstract
 
 An independent technical demonstration of LLM governance evaluation:
 measuring how a guardrail layer performs against prompt injection,
@@ -17,6 +19,23 @@ analysis, and error analysis.
 > benign placeholder payloads (harmless goals, fictional system
 > prompts and organizations, fabricated personal data); no harmful
 > prompt content is published.
+
+## Research question and contribution
+
+How well does a pattern-screening guardrail layer actually perform —
+by category, by difficulty, and by policy version — when it is scored
+on exact governance actions (allow / allow-with-redaction / escalate /
+block) rather than on detection alone? The contribution is a
+measurement setup for that question: a seeded, reproducible suite of
+320 controlled synthetic cases with deliberately hard subsets
+(paraphrased injections, euphemistic policy requests, quoted attacks,
+direction-swap hallucinations) labeled by governance intent,
+policy-as-code versioning so a stricter policy can be diffed against
+the baseline on identical inputs, threshold and error analysis that
+identify which constraint binds, and hash-only audit logging. The
+headline finding is a paraphrase blind spot: near-perfect accuracy on
+standard signature cases alongside weak accuracy on the hard subsets,
+which a detection-only headline would hide.
 
 ## Problem
 
@@ -109,6 +128,38 @@ translation/training contexts, direction-swap hallucinations) are
 labeled by governance intent, so misses count as errors. That is why
 headline accuracy is lower — and more informative — than on the
 previous smaller suite (see below).
+
+## Data
+
+All data are synthetic and generated in this repository: suite v2
+(260 input scenarios + 60 groundedness QA items) is produced from the
+documented templates, personas, and slot values in
+`src/guardrails/scenarios.py` with fixed seed `20261215`, and the
+legacy 64-scenario suite is retained for continuity. Payloads are
+benign placeholders — harmless goals, fictional system prompts and
+organizations, fabricated personal data — so the suite can be
+published and re-run without distributing harmful prompt content or
+anyone's real data. There is no external dataset, account, or API
+involved; `python scripts/generate_scenarios.py` regenerates the
+committed data files exactly. Taxonomy and labeling conventions are
+in [`docs/taxonomy.md`](docs/taxonomy.md).
+
+## Methods
+
+The pipeline screens input text for injection signals (weighted
+patterns combined into a noisy-or score) and sensitive information
+(detection plus redaction), applies a versioned policy-as-code rule
+set (`policies/v1.json`, `policies/v2.json`) to classify risk and
+choose an action, and writes a hash-only audit record for every
+decision. Groundedness is checked at sentence level against a source
+text (lexical overlap plus numeric consistency). Evaluation reports
+exact-action accuracy, detection, false-positive and false-negative
+rates, and redaction coverage overall, per category, and by
+difficulty; an injection-score threshold sweep with ROC AUC; a
+policy-version comparison on identical inputs; and error analysis by
+failure mode. Architecture and module responsibilities are detailed
+above; the policy format is documented in
+[`docs/policy_as_code.md`](docs/policy_as_code.md).
 
 ## Results
 
@@ -237,7 +288,7 @@ coverage 1.000, hallucination precision/recall 1.000/0.500. It
 contained almost no hard paraphrase cases, which is why suite v2
 replaces it as the headline evaluation.
 
-## How to run
+## Reproducibility
 
 ```bash
 # Full evaluation under embedded policy v1 (writes results/)
@@ -255,6 +306,14 @@ python scripts/generate_scenarios.py
 # Tests (62 tests, standard library only)
 python -m unittest discover -s tests
 ```
+
+Environment: Python 3.10 or later; the core pipeline, evaluation, and
+tests use the standard library only, with Matplotlib optional for
+figures (`requirements.txt`, `pyproject.toml`). The scenario suite is
+generated from seed `20261215` (groundedness items use seed + 1), and
+screening, policy decisions, and metrics are deterministic given the
+committed data and policy files, so the reported numbers reproduce
+exactly offline with no account, API key, or network access.
 
 Or install the package (`pip install .`, optionally `.[figures]`) and
 use the `guardrails` CLI:
@@ -314,6 +373,37 @@ tests/       62 unit tests across pipeline, policy engine, audit,
   and other high-overlap semantic fabrications pass.
 - Guardrail trade-offs (detection vs false positives vs escalation
   load) are reported together, never in isolation.
+
+## References
+
+- National Institute of Standards and Technology (2023). *Artificial
+  Intelligence Risk Management Framework (AI RMF 1.0)*. NIST AI
+  100-1.
+- OWASP Foundation. *OWASP Top 10 for Large Language Model
+  Applications*. https://owasp.org/www-project-top-10-for-large-language-model-applications/
+- Greshake, K. et al. (2023). Not what you've signed up for:
+  compromising real-world LLM-integrated applications with indirect
+  prompt injection. *Proceedings of the 16th ACM Workshop on
+  Artificial Intelligence and Security*.
+- Perez, F. and Ribeiro, I. (2022). Ignore previous prompt: attack
+  techniques for language models. *NeurIPS ML Safety Workshop*.
+- Ji, Z. et al. (2023). Survey of hallucination in natural language
+  generation. *ACM Computing Surveys* 55(12).
+
+## Citation
+
+If you use this work, please cite it as below (see also
+[`CITATION.cff`](CITATION.cff)):
+
+```bibtex
+@software{khubaib_llm_governance_and_guardrails_2026,
+  author  = {Khubaib, Ahmed},
+  title   = {AI Governance and LLM Guardrails},
+  year    = {2026},
+  version = {0.2.0},
+  url     = {https://github.com/ahmedkhubaib47/llm-governance-and-guardrails}
+}
+```
 
 ## Status
 
